@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reaction Time Test</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Reaction Time Test</h1>
+
+    <section id="landing" class="centered">
+      <button id="startBtn" class="cta">Begin Test</button>
+    </section>
+
+    <section id="game" class="hidden">
+      <div id="box" class="box" tabindex="0" aria-label="Reaction box"></div>
+      <div id="result" class="result">Press Enter when the color changes.</div>
+      <button id="againBtn" class="cta hidden">Try Again</button>
+    </section>
+
+    <footer class="notes">
+      <p>When the box changes color, press Enter as fast as you can. The time is measured in milliseconds.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
